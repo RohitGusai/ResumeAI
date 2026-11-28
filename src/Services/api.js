@@ -19,7 +19,7 @@
 import axios from "axios";
 
 const api = axios.create({
-    baseURL: "https://13-127-152-161.nip.io/api",
+    baseURL: "https://resume-backend-dauo.onrender.com/api",
     headers: {
         "Content-Type": "multipart/form-data",
     },
