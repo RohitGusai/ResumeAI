@@ -20,9 +20,9 @@ import axios from "axios";
 
 const api = axios.create({
     baseURL: "https://resume-backend-dauo.onrender.com/api",
-    headers: {
-        "Content-Type": "multipart/form-data",
-    },
+    // headers: {
+    //     "Content-Type": "multipart/form-data",
+    // },
 });
 
 export default api;
